@@ -554,19 +554,6 @@
       "container_type": "green_4"
     },
     {
-      "id": "362196608",
-      "lat": 54.713868,
-      "lng": 20.437561,
-      "address": "Радистов, 1",
-      "fractions": [
-        "paper",
-        "metal",
-        "plastic",
-        "glass"
-      ],
-      "container_type": "green_4"
-    },
-    {
       "id": "362196609",
       "lat": 54.70399977452432,
       "lng": 20.501444196860337,
@@ -1198,18 +1185,6 @@
       "container_type": "green_4"
     },
     {
-      "id": "362196661",
-      "lat": 54.73008740739732,
-      "lng": 20.465360500489794,
-      "address": "Коммунальный пер., 5",
-      "fractions": [
-        "paper",
-        "metal",
-        "plastic"
-      ],
-      "container_type": "blue_3"
-    },
-    {
       "id": "362196663",
       "lat": 54.7256195868917,
       "lng": 20.488158479137223,
@@ -1596,19 +1571,6 @@
       "lat": 54.64925195161646,
       "lng": 20.330286782733534,
       "address": "Воскресенская, 3",
-      "fractions": [
-        "paper",
-        "metal",
-        "plastic",
-        "glass"
-      ],
-      "container_type": "green_4"
-    },
-    {
-      "id": "362196695",
-      "lat": 54.712776,
-      "lng": 20.457133,
-      "address": "Вагоностроительная, 16",
       "fractions": [
         "paper",
         "metal",
