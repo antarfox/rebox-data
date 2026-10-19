@@ -971,28 +971,6 @@
     },
     {
       "type": "Feature",
-      "id": "362196608",
-      "properties": {
-        "name": "",
-        "description": "",
-        "iconContent": "",
-        "iconCaption": "Радистов, 1"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.437561,
-          54.713868
-        ]
-      },
-      "options": {
-        "zIndex": 800000047,
-        "order": 800000047,
-        "preset": "islands#darkgreenIcon"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "362196609",
       "properties": {
         "name": "",
@@ -2093,28 +2071,6 @@
     },
     {
       "type": "Feature",
-      "id": "362196661",
-      "properties": {
-        "name": "",
-        "description": "",
-        "iconContent": "",
-        "iconCaption": "Коммунальный пер., 5"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.465360500489794,
-          54.73008740739732
-        ]
-      },
-      "options": {
-        "zIndex": 800000100,
-        "order": 800000100,
-        "preset": "islands#blueIcon"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "362196663",
       "properties": {
         "name": "",
@@ -2792,28 +2748,6 @@
       "options": {
         "zIndex": 800000133,
         "order": 800000133,
-        "preset": "islands#darkgreenIcon"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "362196695",
-      "properties": {
-        "name": "",
-        "description": "",
-        "iconContent": "",
-        "iconCaption": "Вагоностроительная, 16"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.457133,
-          54.712776
-        ]
-      },
-      "options": {
-        "zIndex": 800000134,
-        "order": 800000134,
         "preset": "islands#darkgreenIcon"
       }
     },
